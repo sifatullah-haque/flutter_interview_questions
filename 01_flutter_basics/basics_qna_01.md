@@ -36,6 +36,9 @@
 - `didUpdateWidget()`: parent নতুন widget দিলে পুরনোটির সাথে ডিফ করা যায়।
 - `dispose()`: controller/stream/timer/FocusNode ক্লিনআপ।
 
+<img width="720" height="540" alt="image" src="https://github.com/user-attachments/assets/6bc390ac-7cc7-41ab-b729-ab30018bab52" />
+
+
 **উদাহরণ:**
 
 ```dart
